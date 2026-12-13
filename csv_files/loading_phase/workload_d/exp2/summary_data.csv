@@ -1,0 +1,17 @@
+section,metric,value
+OVERALL,RunTime(ms),37077
+OVERALL,Throughput(ops/sec),2427.380856056315
+TOTAL_GC_TIME,Time(ms),187
+CLEANUP,Operations,16
+CLEANUP,AverageLatency(us),887.75
+CLEANUP,MinLatency(us),4
+CLEANUP,MaxLatency(us),14111
+CLEANUP,95thPercentileLatency(us),19
+CLEANUP,99thPercentileLatency(us),14111
+INSERT,Operations,90000
+INSERT,AverageLatency(us),6127.559277777777
+INSERT,MinLatency(us),500
+INSERT,MaxLatency(us),413951
+INSERT,95thPercentileLatency(us),15503
+INSERT,99thPercentileLatency(us),24591
+INSERT,Return=OK,90000
